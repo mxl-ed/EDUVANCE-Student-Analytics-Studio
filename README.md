@@ -6,7 +6,7 @@
 
 **EDUVANCE** is a browser-based student analytics workspace for exploring academic datasets, understanding data quality, applying transparent cleaning operations, and communicating evidence through interactive visualizations.
 
-[Open the repository](https://github.com/mxl-ed/EDUVANCE-Student-Analytics-Studio)
+<a href="https://mxl-ed.github.io/EDUVANCE-Student-Analytics-Studio/" target="_blank"><strong>🚀 OPEN LIVE APPLICATION</strong></a> · [View source on GitHub](https://github.com/mxl-ed/EDUVANCE-Student-Analytics-Studio)
 
 </div>
 
@@ -44,6 +44,12 @@ No build step or package installation is required.
    ```
 
 3. Visit `http://localhost:8000`.
+
+## Live application
+
+**Launch EDUVANCE:** https://mxl-ed.github.io/EDUVANCE-Student-Analytics-Studio/
+
+The link above is the GitHub Pages address for this repository. If it does not open yet, check **Settings → Pages** and confirm the deployment source is GitHub Actions.
 
 ## Deployment
 
