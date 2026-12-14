@@ -1,3 +1,4 @@
+(()=>{window.eduvanceOpenWorkspace=()=>{const e=document.getElementById('workspace');if(e){e.classList.add('open');e.setAttribute('aria-hidden','false');document.body.classList.add('workspace-open')}};window.eduvanceCloseWorkspace=()=>{const e=document.getElementById('workspace');if(e){e.classList.remove('open');e.setAttribute('aria-hidden','true');document.body.classList.remove('workspace-open')}}})();
 (()=>{'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const S={rows:[],original:[],h:[],name:'No dataset loaded',synthetic:false,view:'overview',page:0,size:10,search:'',sort:null,log:[],x:'',y:'',type:'bar'};
